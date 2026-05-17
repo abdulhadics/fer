@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.env
+
+# YOLOv8 pretrained weights (too large for git)
+yolov8n.pt
+
+# Dataset images (too large — download separately from Roboflow)
+datasetchinese/train/
+datasetchinese/valid/
+datasetchinese/test/
+
+# Training run weights (large .pt and .torchscript files)
+runs/detect/training_runs/chinese_dataset_run/weights/
+
+# Flutter / Dart
+hive_demo/.dart_tool/
+hive_demo/.packages
+hive_demo/build/
+hive_demo/.flutter-plugins
+hive_demo/.flutter-plugins-dependencies
+hive_demo/.pub-cache/
+hive_demo/pubspec.lock
+hive_demo/.metadata
+
+# Android build
+hive_demo/android/.gradle/
+hive_demo/android/app/build/
+hive_demo/android/local.properties
+
+# iOS
+hive_demo/ios/Pods/
+hive_demo/ios/.symlinks/
+hive_demo/ios/Flutter/Generated.xcconfig
+hive_demo/ios/Flutter/flutter_export_environment.sh
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Gemini
+.gemini/

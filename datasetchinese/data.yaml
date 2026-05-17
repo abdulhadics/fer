@@ -1,0 +1,14 @@
+path: d:/hive/datasetchinese
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 8
+names: ['Bored', 'Disgust', 'Fear', 'Happy', 'Neutral', 'Sad', 'Surprise', 'people-Emotion']
+
+roboflow:
+  workspace: abduls-workspace-0n3zn
+  project: -u1wvm-aakfd
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/abduls-workspace-0n3zn/-u1wvm-aakfd/dataset/1
